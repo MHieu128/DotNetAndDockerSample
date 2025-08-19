@@ -1,0 +1,17 @@
+# .gitignore for .NET projects
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+# Docker
+Dockerfile
+.dockerignore
+# OS generated files
+.DS_Store
+Thumbs.db
+# Rider
+.idea/
+*.sln.iml
